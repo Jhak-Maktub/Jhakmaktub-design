@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contato — jhakMaktub_design</title>
+  <meta name="description" content="Contacto — solicite orçamento e fale com jhakMaktub_design" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">jhakMaktub_design</a>
+      <nav class="nav">
+        <a href="index.html">Início</a>
+        <a href="portfolio.html">Portfólio</a>
+        <a href="contato.html" class="btn primary">Contato</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section contact-section alt">
+      <div class="container">
+        <h1>Contato</h1>
+        <p class="muted">Pronto para trabalhar juntos? Preenche o formulário abaixo ou usa WhatsApp.</p>
+
+        <div class="contact-grid">
+          <form id="contactForm" class="contact-form" method="POST" action="https://formspree.io/f/mldejqyd">
+            <label>
+              Nome
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              Mensagem
+              <textarea name="message" rows="6" required></textarea>
+            </label>
+            <button type="submit" class="btn primary">Enviar Mensagem</button>
+            <p class="small muted">Ou mande WhatsApp: <a href="https://wa.me/258842104725" target="_blank">+258 84 210 4725</a></p>
+          </form>
+
+          <aside class="contact-info">
+            <h3>Informações</h3>
+            <p>Envio de propostas, orçamentos e dúvidas — respondo normalmente em 24-48h.</p>
+            <ul>
+              <li>Email: jacobsambo9@gmail.com</li>
+              <li>WhatsApp: +258 84 210 4725</li>
+              <li>Instagram: @jhakMaktub_design</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year-contact"></span> jhakMaktub_design — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
